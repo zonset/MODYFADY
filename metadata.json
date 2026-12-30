@@ -1,0 +1,6 @@
+{
+  "name": "MojoDrop",
+  "description": "Browse Modrinth and install mods, auto-extracted .mrpack modpacks, resource packs, and shaders directly into MojoLauncher or custom folders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
